@@ -1,0 +1,17 @@
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/bin/Debug/net8.0/UdemyRabbitMQ.publisher
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/bin/Debug/net8.0/UdemyRabbitMQ.publisher.deps.json
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/bin/Debug/net8.0/UdemyRabbitMQ.publisher.runtimeconfig.json
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/bin/Debug/net8.0/UdemyRabbitMQ.publisher.dll
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/bin/Debug/net8.0/UdemyRabbitMQ.publisher.pdb
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/bin/Debug/net8.0/RabbitMQ.Client.dll
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/UdemyRabbitMQ.publisher.csproj.AssemblyReference.cache
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/UdemyRabbitMQ.publisher.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/UdemyRabbitMQ.publisher.AssemblyInfoInputs.cache
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/UdemyRabbitMQ.publisher.AssemblyInfo.cs
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/UdemyRabbitMQ.publisher.csproj.CoreCompileInputs.cache
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/UdemyRab.7BE239A9.Up2Date
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/UdemyRabbitMQ.publisher.dll
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/refint/UdemyRabbitMQ.publisher.dll
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/UdemyRabbitMQ.publisher.pdb
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/UdemyRabbitMQ.publisher.genruntimeconfig.cache
+/Users/gorkemtutuncu/RiderProjects/UdemyRabbitMQ/UdemyRabbitMQ.publisher/obj/Debug/net8.0/ref/UdemyRabbitMQ.publisher.dll
